@@ -50,5 +50,7 @@
     </logging>
     <php>
         <ini name="memory_limit" value="-1" />
+        <!-- La aplicación lo exige; así los tests no dependen de un .env. -->
+        <env name="APP_URL" value="http://localhost" />
     </php>
 </phpunit>

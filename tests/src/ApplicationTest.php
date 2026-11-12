@@ -148,7 +148,6 @@ final class ApplicationTest extends TestCase
     {
         $application = new Application(new Environment('test', true, [
             'PROJECT_DIR' => dirname(__DIR__, 2),
-            'APP_URL' => 'http://localhost',
         ]));
 
         $request = new ServerRequest(
